@@ -6,7 +6,7 @@
 
 Program TCMB bültenini okur, seçtiğiniz kurları SAP kayıtlarıyla karşılaştırır. **Deneme işaretliyse yalnız sonucu gösterir; işareti kaldırırsanız kur yazabilir.** OB08, kaydı kontrol edeceğiniz SAP ekranıdır.
 
-![Ön izleme, gerçek kayıt ve günlük otomasyon](docs/images/goals-tr.svg)
+![Ön izleme, OB08 kaydı veya günlük zamanlama seçeneklerinden birini seçin.](docs/images/goals-tr.png)
 
 | Hedef | Yol | Kontrol noktası |
 |---|---|---|
@@ -20,7 +20,7 @@ Doğrulanmış ortamlar ve bekleyen kontroller [tek tabloda](docs/validation.md)
 <a id="hazirlik"></a>
 ## Başlamadan önce üç hazırlık
 
-![SAP erişimi, kur kararları ve bağlantı](docs/images/prepare-tr.svg)
+![Raporu etkinleştirin, kur tiplerini ve oranları kontrol edin, ardından TCMB erişimini sınayın.](docs/images/prepare-tr.png)
 
 1. **SAP erişimi:** SE38'de program oluşturup etkinleştirebilen bir SAP geliştiricisi olun. Taşımak için kendi Z/Y paketinizi ve Workbench alt görevinizi hazırlayın. `$TMP` yalnız yerel deneme içindir, transport edilemez.
 2. **Kur kararları:** para birimleri, SAP kur tipleri ve geçerlilik tarihi belirlenmeli. OBBS'de dönüşüm oranlarını kontrol edin. Örnek `M` değerinin kurumunuz için doğru olduğunu varsaymayın.
@@ -45,7 +45,7 @@ Eski sürümünüz varsa önce özel kod ve varyantlarınızı koruyun; [geçiş
 <a id="onizleme"></a>
 ## Yol A — Kurları kaydetmeden görmek
 
-![Ön izleme yolu](docs/images/preview-path-tr.svg)
+![Tek gün ve para birimi seçin. Deneme işaretliyken F8 ile sonucu inceleyin.](docs/images/preview-path-tr.png)
 
 ### A1. Küçük bir seçim hazırlayın
 
@@ -99,7 +99,7 @@ Tek günlük sonucu doğruladıktan sonra tarih aralığına veya başka dövizl
 <a id="ilk-kayit"></a>
 ## Yol B — OB08'e kayıt eklemek veya güncellemek
 
-![Kayıt ve doğrulama yolu](docs/images/write-path-tr.svg)
+![Ön izlemeyi inceleyin, OB08 bakımından çıkın, Deneme işaretini kaldırıp F8’e basın. OB08’de sonucu doğrulayın.](docs/images/write-path-tr.png)
 
 ### B1. Mevcut kayıt davranışını seçin
 
@@ -128,6 +128,8 @@ Kontrol bitince OB08 bakımından çıkın. Programda Deneme'yi tekrar işaretle
 
 <a id="gunluk-kullanim"></a>
 ## Yol C — Her gün otomatik çalıştırmak
+
+![Deneme varyantında dinamik tarih belirleyin. SM36 ile bir kez çalıştırın, SM37 üzerinden günlüğü ve çıktıyı kontrol edin.](docs/images/daily-job-tr.png)
 
 **Akış:** seçimler → varyant → SM36 iş tanımı → SM37 log ve spool. Varyant ayarları saklar; job aynı programı bu ayarlarla çalıştırır. Önce kur yazmayan bir job ile sınayın.
 

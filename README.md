@@ -1,8 +1,8 @@
-![TCMB rates inside SAP: one ABAP report to preview, save and schedule](docs/images/tcmb-cover.png)
-
 # TCMB exchange rates → SAP
 
-> **English** | [Türkçe](README.tr.md)
+> **English** | [Türkçe](README.tr.md) · [Diagrams](docs/images/README.md)
+
+![Preview the central bank’s daily bulletin before saving rates in SAP.](docs/images/cover-en.png)
 
 **Upload one report, run it, and bring TCMB exchange rates into SAP.**
 
@@ -26,7 +26,7 @@ Article on SAP Community: [Import TCMB Exchange Rates into SAP with a Single ABA
 
 ## Three things to prepare
 
-![SAP access, rate choices and connectivity](docs/images/prepare-en.svg)
+![Activate the SAP report, check rate types and ratios, then test access to the TCMB bulletin.](docs/images/prepare-en.png)
 
 1. **SAP access:** create and activate `ZCHE_TCMB_LOAD` in SE38 using the [source file](src/zche_tcmb_load.prog.abap). A separate installer, custom tables and abapGit are unnecessary; abapGit remains an alternative.
 2. **Rate choices:** decide currencies, SAP rate types and valid-from dates. Check translation ratios in OBBS, especially for currencies quoted per 100 units.

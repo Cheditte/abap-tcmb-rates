@@ -1,8 +1,8 @@
-![TCMB kurlarını tek ABAP raporuyla SAP’ye alın: ön izleme, kayıt ve zamanlama](docs/images/tcmb-cover.png)
-
 # TCMB döviz kurları → SAP
 
-> [English](README.md) | **Türkçe**
+> [English](README.md) | **Türkçe** · [Şemalar](docs/images/README.md)
+
+![TCMB’nin günlük bültenindeki kurları SAP’ye kaydetmeden önce inceleyin.](docs/images/cover-tr.png)
 
 **Tek programı yükleyin, çalıştırın; TCMB kurlarını SAP’ye alın.**
 
@@ -26,7 +26,7 @@ SAP Community yazısı (İngilizce): [Import TCMB Exchange Rates into SAP with a
 
 ## Üç hazırlık gerekiyor
 
-![SAP erişimi, kur kararları ve bağlantı](docs/images/prepare-tr.svg)
+![Raporu etkinleştirin, kur tiplerini ve oranları kontrol edin, ardından TCMB erişimini sınayın.](docs/images/prepare-tr.png)
 
 1. **SAP erişimi:** [Kaynak dosyayı](src/zche_tcmb_load.prog.abap) SE38'de `ZCHE_TCMB_LOAD` olarak oluşturup etkinleştirebilmelisiniz. Ayrı installer veya özel tablo gerekmez; abapGit isteğe bağlıdır.
 2. **Kur kararları:** hangi dövizler, hangi SAP kur tipi, hangi geçerlilik tarihi? OBBS dönüşüm oranlarını kontrol edin; özellikle 100 birim üzerinden yayımlanan kurlara dikkat edin.
