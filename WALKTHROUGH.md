@@ -6,7 +6,7 @@
 
 The report reads TCMB bulletins and compares selected rates with SAP records. **Test run checked: preview only. Clear it: the report can write exchange rates.** OB08 is where you verify the resulting records.
 
-![Preview, write and daily scheduling](docs/images/goals-en.svg)
+![Choose a preview, an OB08 update or a daily scheduled job.](docs/images/goals-en.png)
 
 | Goal | Path | Completion check |
 |---|---|---|
@@ -19,7 +19,7 @@ The report reads TCMB bulletins and compares selected rates with SAP records. **
 
 ## Prepare three things
 
-![SAP access, rate choices and connectivity](docs/images/prepare-en.svg)
+![Activate the SAP report, check rate types and ratios, then test access to the TCMB bulletin.](docs/images/prepare-en.png)
 
 1. **SAP development access:** create/activate a report in SE38. Use your customer Z/Y package and Workbench task for transport. `$TMP` is for local trials and cannot be transported.
 2. **FI choices:** decide currencies, SAP rate types and valid-from dates. Verify OBBS factors. The example `M` rate type is not a recommendation for every company.
@@ -42,7 +42,7 @@ For long-line errors, disable **Downwards-compatible line length (72)** / **Forc
 <a id="preview"></a>
 ## Path A — Preview without saving
 
-![Preview path](docs/images/preview-path-en.svg)
+![Choose one day and currency. Leave Test run selected and press F8 to inspect the result.](docs/images/preview-path-en.png)
 
 ### A1. Select one day and one currency
 
@@ -96,7 +96,7 @@ After the small trial, add dates/currencies. Use the multiple-selection **Select
 <a id="first-write"></a>
 ## Path B — Write and verify OB08
 
-![Write path](docs/images/write-path-en.svg)
+![Review the preview, exit OB08 maintenance, clear Test run and press F8. Reopen OB08 to verify.](docs/images/write-path-en.png)
 
 ### B1. Choose existing-record behavior
 
@@ -125,6 +125,8 @@ Exit maintenance, then rerun the report with **Test checked** and identical sele
 
 <a id="daily-use"></a>
 ## Path C — Run automatically each day
+
+![Save a dynamic date in a test variant, run once in SM36 and check the log and spool in SM37.](docs/images/daily-job-en.png)
 
 **Flow:** selections → variant → SM36 job → SM37 log/spool. A variant stores settings; a job runs the report with those settings. First rehearse without writing.
 
